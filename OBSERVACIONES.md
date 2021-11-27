@@ -1,1 +1,2 @@
-Tras haber hecho una planificación, hemos decidido cambiarla. Esto se debe a que teníamos demasiadas iteraciones que causaban un sobre esfuerzo. De esta manera, hemos juntado los requisitos funcionales que tienen fuerte relación entre sí en el mismo caso de uso e iteración
+_27/11/2021_ Reestructuración casos de uso:
+Tras haber hecho una planificación, hemos decidido cambiarla. Esto se debe a que teníamos demasiadas iteraciones que causaban un sobre esfuerzo. De esta manera, hemos juntado los requisitos funcionales que tienen fuerte relación entre sí en el mismo caso de uso e iteración.
