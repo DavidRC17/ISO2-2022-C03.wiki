@@ -11,4 +11,4 @@ MANEJAR ENFERMEDADES INFECTOCONTAGIOSAS - PRIORIDAD 1
 
 ![Diagrama de Comunicación 1](https://github.com/DavidRC17/ISO2-2022-C03/blob/main/Imagenes/Iteracion1_DiagramaCom1.PNG)
 ![Diagrama de Comunicación 2](https://github.com/DavidRC17/ISO2-2022-C03/blob/main/Imagenes/Iteracion1_DiagramaCom2.PNG)
-![Diagrama UML](https://github.com/DavidRC17/ISO2-2022-C03/blob/main/Imagenes/Iteracion1_UML.PNGG)
+![Diagrama UML](https://github.com/DavidRC17/ISO2-2022-C03/blob/main/Imagenes/Iteracion1_UML.PNG)
