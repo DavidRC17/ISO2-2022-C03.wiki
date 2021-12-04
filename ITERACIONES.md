@@ -12,3 +12,12 @@ MANEJAR ENFERMEDADES INFECTOCONTAGIOSAS - PRIORIDAD 1
 ![Diagrama de Comunicación 1](https://github.com/DavidRC17/ISO2-2022-C03/blob/main/Imagenes/Iteracion1_DiagramaCom1.PNG)
 ![Diagrama de Comunicación 2](https://github.com/DavidRC17/ISO2-2022-C03/blob/main/Imagenes/Iteracion1_DiagramaCom2.PNG)
 ![Diagrama UML](https://github.com/DavidRC17/ISO2-2022-C03/blob/main/Imagenes/Iteracion1_UML.PNG)
+
+# Iteración 2
+ADMINISTRAR INVENTARIO - PRIORIDAD 2
+
+**Requisitos**: a la hora de administrar el inventario, tanto el empleado como el SESCAM tienen que ser capaces de comprobar el inventario como de registrar previsiones nuevas
+
+![Diagrama de Comunicación 1](https://github.com/DavidRC17/ISO2-2022-C03/blob/main/Imagenes/Iteracion2_DiagramaCom1.PNG)
+![Diagrama de Comunicación 2](https://github.com/DavidRC17/ISO2-2022-C03/blob/main/Imagenes/Iteracion2_DiagramaCom2.PNG)
+![Diagrama UML](https://github.com/DavidRC17/ISO2-2022-C03/blob/main/Imagenes/Iteracion2_UML.PNG)
