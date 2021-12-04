@@ -19,5 +19,5 @@ ADMINISTRAR INVENTARIO - PRIORIDAD 2
 **Requisitos**: a la hora de administrar el inventario, tanto el empleado como el SESCAM tienen que ser capaces de comprobar el inventario como de registrar previsiones nuevas
 
 ![Diagrama de Comunicación 1](https://github.com/DavidRC17/ISO2-2022-C03/blob/main/Imagenes/Iteracion2_DiagramaCom1.png)
-![Diagrama de Comunicación 2](https://github.com/DavidRC17/ISO2-2022-C03/blob/main/Imagenes/Iteracion2_DiagramaCom2.png)
+![Diagrama de Comunicación 2](https://github.com/DavidRC17/ISO2-2022-C03/blob/main/Imagenes/Iteracion 2_DiagramaCom2.png)
 ![Diagrama UML](https://github.com/DavidRC17/ISO2-2022-C03/blob/main/Imagenes/Iteracion2_UML.png)
