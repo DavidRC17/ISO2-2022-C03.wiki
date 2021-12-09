@@ -7,7 +7,7 @@ Esta es la definición de nuestro diagrama de casos de uso, después de haber es
 # Iteración 1
 **VERSION: 0.0.0**
 
-----------------------------------------------------------------------------------------------------------------------------------------------------
+---------------------------------------------------------------------------------------------------------------------------------------------------------
 
 MANEJAR ENFERMEDADES INFECTOCONTAGIOSAS - PRIORIDAD 1
 
@@ -19,6 +19,9 @@ MANEJAR ENFERMEDADES INFECTOCONTAGIOSAS - PRIORIDAD 1
 
 # Iteración 2
 **VERSION: 1.0.0**
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+
 ADMINISTRAR INVENTARIO - PRIORIDAD 2
 
 **Requisitos**: a la hora de administrar el inventario, tanto el empleado como el SESCAM tienen que ser capaces de comprobar el inventario como de registrar previsiones nuevas
@@ -29,6 +32,9 @@ ADMINISTRAR INVENTARIO - PRIORIDAD 2
 
 # Iteración 3
 **VERSION: 1.1.0**
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+
 ADMINISTRAR PACIENTES - PRIORIDAD 2
 
 **Requisitos**: a la hora de administrar los pacientes, el empleado del hospital tiene que se capaz de ejecutar diversas acciones. Estas acciones son: registrar a un paciente que no esté en la base de datos, consultar información personal de la ciudadanía y solicitar envío de mensaje SMS. A continuación, los diagramas de comunicación y el UML correspondiente:
@@ -38,6 +44,9 @@ ADMINISTRAR PACIENTES - PRIORIDAD 2
 ![Iteración 3 Diagrama UML](https://github.com/DavidRC17/ISO2-2022-C03/blob/main/Imagenes/Iteracion3_UML.png)
 
 # Iteración 4
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+
 **VERSION: 1.2.0**
 MANEJAR DATOS ESTADÍSTICOS - PRIORIDAD 3
 **Requisitos**: tanto el empleado como el SESCAM pueden consultar los datos estadísticos de las enfermedades registradas y si no están creados poder calcularlos. A continuación, los diagramas de comunicación y el UML correspondiente:
