@@ -6,6 +6,9 @@ Esta es la definición de nuestro diagrama de casos de uso, después de haber es
 
 # Iteración 1
 **VERSION: 0.0.0**
+
+----------------------------------------------------------------------------------------------------------------------------------------------------
+
 MANEJAR ENFERMEDADES INFECTOCONTAGIOSAS - PRIORIDAD 1
 
 **Requisitos**: dentro de el manejo de las enfermedades, el empleado del hospital tiene que se capaz de ejecutar diversas acciones con estas. Estas acciones son; añadir una enfermedad con todos sus atributos incluidos, eliminar enfermedad en caso de que dicha enfermedad esté guardada en la base datos y por último pero no menos importante, modificar una enfermedad para facilitar el proceso, en caso de que algún dato sea erróneo. A continuación, los diagramas de comunicación y el UML correspondiente
