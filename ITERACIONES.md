@@ -30,3 +30,12 @@ ADMINISTRAR PACIENTES - PRIORIDAD 2
 ![Iteración 3 Diagrama Comunicación 1](https://github.com/DavidRC17/ISO2-2022-C03/blob/main/Imagenes/Iteracion3_DiagramaCom1.png)
 ![Iteración 3 Diagrama Comunicación 2](https://github.com/DavidRC17/ISO2-2022-C03/blob/main/Imagenes/Iteracion3_DiagramaCom2.png)
 ![Iteración 3 Diagrama UML](https://github.com/DavidRC17/ISO2-2022-C03/blob/main/Imagenes/Iteracion3_UML.png)
+
+# Iteración 4
+MANEJAR DATOS ESTADÍSTICOS - PRIORIDAD 3
+**Requisitos**: tanto el empleado como el SESCAM pueden consultar los datos estadísticos de las enfermedades registradas y si no están creados poder calcularlos. A continuación, los diagramas de comunicación y el UML correspondiente:
+
+![Iteración 4 Diagrama Comunicación 1](https://github.com/DavidRC17/ISO2-2022-C03/blob/main/Imagenes/Iteracion3_DiagramaCom1.png)
+![Iteración 4 Diagrama Comunicación 2](https://github.com/DavidRC17/ISO2-2022-C03/blob/main/Imagenes/Iteracion3_DiagramaCom2.png)
+![Iteración 4 Diagrama UML](https://github.com/DavidRC17/ISO2-2022-C03/blob/main/Imagenes/Iteracion3_UML.png)
+
