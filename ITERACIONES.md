@@ -44,10 +44,10 @@ ADMINISTRAR PACIENTES - PRIORIDAD 2
 ![Iteración 3 Diagrama UML](https://github.com/DavidRC17/ISO2-2022-C03/blob/main/Imagenes/Iteracion3_UML.png)
 
 # Iteración 4
+**VERSION: 1.2.0**
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 
-**VERSION: 1.2.0**
 MANEJAR DATOS ESTADÍSTICOS - PRIORIDAD 3
 **Requisitos**: tanto el empleado como el SESCAM pueden consultar los datos estadísticos de las enfermedades registradas y si no están creados poder calcularlos. A continuación, los diagramas de comunicación y el UML correspondiente:
 
