@@ -58,6 +58,9 @@ MANEJAR DATOS ESTADÍSTICOS - PRIORIDAD 3
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 
+# Iteración 5
+**VERSION: 1.3.0**
+
  Crear campañas - PRIORIDAD 4
 **Requisitos**: El SESCAM podrá realizar dos tipos de campañas, tanto informativa como de vacunación, desde la aplicación. A continuación, los diagramas de comunicación y el UML correspondiente:
 
