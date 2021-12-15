@@ -76,8 +76,8 @@ MANEJAR DATOS ESTADÍSTICOS - PRIORIDAD 3
  Iniciar Sesión - PRIORIDAD 4
 **Requisitos**: El empleado deberá iniciar sesión para tener acceso al sistema. A continuación, los diagramas de comunicación y el UML correspondiente:
 
-![Iteración 6 Diagrama Comunicación 1](https://github.com/DavidRC17/ISO2-2022-C03/blob/main/Imagenes/Iteracion6_DiagramaCom1.PNG)
-![Iteración 6 Diagrama Comunicación 1](https://github.com/DavidRC17/ISO2-2022-C03/blob/main/Imagenes/Iteracion6_DiagramaCom1.PNG)
+![Iteración 6 Diagrama Comunicación 1](https://github.com/DavidRC17/ISO2-2022-C03/blob/main/Imagenes/Iteracion6_DiagramaCom1.png)
+![Iteración 6 Diagrama Comunicación 1](https://github.com/DavidRC17/ISO2-2022-C03/blob/main/Imagenes/Iteracion6_DiagramaCom2.png)
 ![Iteración 6 Diagrama UML](https://github.com/DavidRC17/ISO2-2022-C03/blob/main/Imagenes/Iteracion6_UML.png)
 
 
