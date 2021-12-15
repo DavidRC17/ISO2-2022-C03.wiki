@@ -55,3 +55,14 @@ MANEJAR DATOS ESTADÍSTICOS - PRIORIDAD 3
 ![Iteración 4 Diagrama Comunicación 2](https://github.com/DavidRC17/ISO2-2022-C03/blob/main/Imagenes/Iteracion4_DiagramaCom2.PNG)
 ![Iteración 4 Diagrama UML](https://github.com/DavidRC17/ISO2-2022-C03/blob/main/Imagenes/Iteracion4_UML.PNG)
 
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+
+ Crear campañas - PRIORIDAD 4
+**Requisitos**: El SESCAM podrá realizar dos tipos de campañas, tanto informativa como de vacunación, desde la aplicación. A continuación, los diagramas de comunicación y el UML correspondiente:
+
+![Iteración 5 Diagrama Comunicación 1](https://github.com/DavidRC17/ISO2-2022-C03/blob/main/Imagenes/Iteracion5_DiagramaCrearCampania1.png)
+![Iteración 5 Diagrama Comunicación 2](https://github.com/DavidRC17/ISO2-2022-C03/blob/main/Imagenes/Iteracion5_DiagramaCrearCampania2.png)
+![Iteración 5 Diagrama UML](https://github.com/DavidRC17/ISO2-2022-C03/blob/main/Imagenes/Iteracion5_UML.png)
+
+
