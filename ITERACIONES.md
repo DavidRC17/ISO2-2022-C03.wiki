@@ -1,8 +1,8 @@
 # Iteración 0
 
+En esta primera etapa, lo primero que hemos realizado es una reunión de toma de contacto para conocernos los miembros del equipo y charlar sobre nuestras vidas y nuestro paso por la carrera. Una vez hecho esto, hemos definido la estructura principal del proyecto, identificando los requisitos funcionales y los casos de uso para posteriormente, hacer un reparto de iteraciones junto con la planificación temporal y esfuerzos que cada miembro del equipo tendría atribuido. Todo esto está mejor explicado y definido en el informe (![PLANIFICACIÓN Y ESFUERZOS](https://github.com/DavidRC17/ISO2-2022-C03/blob/main/Planificaci%C3%B3n%20y%20Esfuerzos_It0.pdf)). A continuación, esta es la definición de nuestro diagrama de casos de uso:
 ![Diagrama de Casos de Uso](https://github.com/DavidRC17/ISO2-2022-C03/blob/main/Imagenes/DiagramaCasosUso.PNG)
 
-Esta es la definición de nuestro diagrama de casos de uso, después de haber establecido todas las relaciones proseguimos con las demás.
 
 # Iteración 1
 **VERSION: 0.0.0**
