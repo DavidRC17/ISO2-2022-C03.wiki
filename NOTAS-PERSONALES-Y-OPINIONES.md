@@ -9,4 +9,7 @@ En mi opinión, considero que hemos trabajado bastante bien en equipo. GitHub no
 # David Valbuena
 # Aitor Jorge
 # Diego Sepúlveda
+
+Al terminar el proyecto, la sensación que tengo es de que ha habido un sobreesfuerzo por no conocer bien las herramientas y una vez conocidas y haber realizado el trabajo a pesar de ellas, en vez de gracias a ellas, tengo claro que ahora podríamos coordinarnos y realizar de nuevo el proyecto en poquísimo tiempo y, todo lo que no esta tan bien como debería, haberlo hecho mejor. Lo que hemos conseguido ha sido gracias al esfuerzo de parte de todo el equipo, quedando muy regularmente cuando se ha podido para compartir los descubrimientos con github y las demás herramientas. En resumen, la nota que creo que nos merecemos es próxima al 7,5. A pesar de haber sido un poco pesada la carga de trabajo, me quedo con lo aprendido y estoy seguro de que voy a poder aplicar todo lo aprendido en la asignatura para ser mucho más eficiente en mis próximos trabajos o proyectos, así como poder manejarme en equipos más grandes en los que no sea posible estar reunidos con todo el equipo para superar las dificultades.
+
 # Óscar Veloso
