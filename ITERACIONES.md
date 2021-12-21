@@ -80,4 +80,9 @@ MANEJAR DATOS ESTADÍSTICOS - PRIORIDAD 3
 ![Iteración 6 Diagrama Comunicación 1](https://github.com/DavidRC17/ISO2-2022-C03/blob/main/Imagenes/Iteracion6_DiagramaCom2.png)
 ![Iteración 6 Diagrama UML](https://github.com/DavidRC17/ISO2-2022-C03/blob/main/Imagenes/Iteracion6_UML.png)
 
+# Iteración 7
+**RELEASE**
 
+Esta iteración corresponde a la Release del proyecto. Se han realizado los últimos retoques finales por parte de todo el grupo para comprobar que todas las iteraciones están correctamente realizadas y unificadas, así como revisar y modificar la documentación pertinente.
+
+El coste es de 2.0000€ y la fecha de finalización es la correspondiente al 22/12/2021.
